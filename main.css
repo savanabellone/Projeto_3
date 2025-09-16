@@ -1,0 +1,147 @@
+:root {
+  --comix-red: #f90505;
+  --comix-dark: #efefef;
+  --bg-red-light: rgba(228, 228, 228, 0.463);
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+header {
+  background: var(--comix-red);
+}
+
+.navbar-brand,
+.nav-link {
+  font-family: 'Bungee', sans-serif;
+  color: #fff !important;
+}
+
+.nav-link.btn-visible:hover {
+  box-shadow: 0 0 10px rgba(249, 5, 5, 0.9);
+}
+
+.carousel-inner img.carousel-img {
+  width: 100%;
+  height: 620px;
+  object-fit: cover;
+}
+
+.section-title {
+  font-family: 'Bungee', sans-serif;
+  color: var(--comix-red);
+  text-align: center;
+}
+
+.section-desc {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.red-bg {
+  background: var(--bg-red-light);
+  padding: 4rem 0;
+}
+
+.alt {
+  background: #fff;
+  padding: 4rem 0;
+}
+
+.btn-red {
+  background: var(--comix-red);
+  color: #000000;
+  border: 2px solid transparent;
+}
+
+.btn-red:hover {
+  box-shadow: 0 0 14px rgba(249, 5, 5, 0.9);
+  color: #060606;
+}
+
+.btn-outline-red {
+  border: 2px solid var(--comix-red);
+  color: var(--comix-red);
+}
+
+.btn-outline-red:hover {
+  background: var(--comix-red);
+}
+
+.card-plan {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: .8rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  min-height: 260px;
+}
+
+.hero-card {
+  border: 2px solid transparent;
+  padding: 1rem;
+  border-radius: .6rem;
+  transition: all .3s;
+  text-align: center;
+}
+
+.hero-card:hover {
+  border-color: var(--comix-red);
+  box-shadow: 0 0 14px rgba(249, 5, 5, 0.8);
+}
+
+.hero-img {
+  max-width: 150px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 1rem auto;
+  transition: transform .3s;
+}
+
+.hero-card:hover .hero-img {
+  transform: scale(1.05);
+}
+
+.plan-info {
+  background: #fff;
+  padding: 1rem;
+  border-radius: .6rem;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.contact-box {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: .6rem;
+  background: #fdfdfd;
+}
+
+.contact-box i {
+  color: var(--comix-dark);
+  margin-right: .5rem;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.nav-link.btn-visible {
+  background: transparent;
+  color: #fff !important;
+  border: 2px solid #000;
+  border-image: linear-gradient(45deg, var(--comix-red), #000) 1;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+}
+
+.nav-link.btn-visible:hover {
+  box-shadow: 0 0 10px rgba(249, 5, 5, 0.9);
+}
+
+#super-herois {
+  padding-top: 5rem;
+  padding-bottom: 7rem;
+}
